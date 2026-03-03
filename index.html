@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Link Tree | mvwuplvl</title>
+    <meta name="description" content="Retrouve tous mes réseaux sociaux sur mon Linktree clone.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #000000;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Smooth hover animations */
+        /* .group:hover {
+            transform: scale(1.02);
+        } */
+
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #000;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-black text-white flex items-center justify-center p-4">
+    <main class="w-full max-w-xl">
+        <div class="text-center px-2">
+            <!-- Profile Section -->
+            <div class="mb-8">
+                <div class="relative inline-block mb-4">
+                    <img 
+                        src="https://static.photos/people/200x200/42" 
+                        alt="Photo de profil" 
+                        class="w-28 h-28 rounded-full border-2 border-white/20 object-cover shadow-2xl"
+                    >
+                </div>
+
+                <h1 class="text-xl font-semibold text-white mb-1">@TonPseudo</h1>
+                <p class="text-white/60 text-sm font-normal">Créateur de contenu • Gaming & Lifestyle</p>
+            </div>
+
+            <!-- Social Links -->
+            <div class="space-y-3">
+                <!-- Twitch -->
+                <a href="https://www.twitch.tv/mvw07" target="_blank" rel="noopener noreferrer" 
+                   class="group flex items-center justify-between w-full p-4 bg-white/10 border border-white/10 rounded-2xl text-white font-medium transition-all duration-200 hover:bg-white/20 hover:scale-[1.02] hover:border-white/30">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-[#9146FF]/20 flex items-center justify-center">
+                            <i data-lucide="twitch" class="w-5 h-5 text-[#9146FF]"></i>
+                        </div>
+                        <div class="text-left">
+                            <div class="font-semibold">Twitch</div>
+                            <div class="text-xs text-white/50">Rejoins mes lives</div>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-up-right" class="w-5 h-5 text-white/40 group-hover:text-white transition-colors"></i>
+                </a>
+
+                <!-- YouTube -->
+                <a href="https://www.youtube.com/@MVW07" target="_blank" rel="noopener noreferrer"
+                   class="group flex items-center justify-between w-full p-4 bg-white/10 border border-white/10 rounded-2xl text-white font-medium transition-all duration-200 hover:bg-white/20 hover:scale-[1.02] hover:border-white/30">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-[#FF0000]/20 flex items-center justify-center">
+                            <i data-lucide="youtube" class="w-5 h-5 text-[#FF0000]"></i>
+                        </div>
+                        <div class="text-left">
+                            <div class="font-semibold">YouTube</div>
+                            <div class="text-xs text-white/50">Mes vidéos</div>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-up-right" class="w-5 h-5 text-white/40 group-hover:text-white transition-colors"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/mvw.uplvl/" target="_blank" rel="noopener noreferrer" 
+                   class="group flex items-center justify-between w-full p-4 bg-white/10 border border-white/10 rounded-2xl text-white font-medium transition-all duration-200 hover:bg-white/20 hover:scale-[1.02] hover:border-white/30">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 via-pink-500 to-orange-400/20 flex items-center justify-center">
+                            <i data-lucide="instagram" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <div class="text-left">
+                            <div class="font-semibold">Instagram</div>
+                            <div class="text-xs text-white/50">Photos & Stories</div>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-up-right" class="w-5 h-5 text-white/40 group-hover:text-white transition-colors"></i>
+                </a>
+
+
+            </div>
+
+            <!-- Footer -->
+            <div class="mt-8 flex justify-center gap-2">
+                <button onclick="sharePage()" aria-label="Partager la page" class="p-3 rounded-full bg-white/5 border border-white/10 text-white/60 hover:text-white hover:bg-white/10 transition-all">
+                    <i data-lucide="share-2" class="w-5 h-5"></i>
+                </button>
+                <button onclick="copyLink()" aria-label="Copier le lien" class="p-3 rounded-full bg-white/5 border border-white/10 text-white/60 hover:text-white hover:bg-white/10 transition-all">
+                    <i data-lucide="copy" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <p class="mt-8 text-white/30 text-xs">Linktree Clone • Made with ❤️</p>
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-4 left-1/2 transform -translate-x-1/2 bg-white text-gray-800 px-6 py-3 rounded-full shadow-2xl opacity-0 transition-opacity duration-300 pointer-events-none font-medium text-sm z-50 flex items-center gap-2">
+        <i data-lucide="check-circle" class="w-4 h-4 text-green-500"></i>
+        <span id="toast-message">Lien copié !</span>
+    </div>
+
+    <script>
+        window.onload = function() {
+            lucide.createIcons();
+
+            // Copy link function
+            window.copyLink = function() {
+                navigator.clipboard.writeText(window.location.href);
+                showToast('Lien copié dans le presse-papier !');
+            }
+
+            // Share page function
+            window.sharePage = async function() {
+                if (navigator.share) {
+                    try {
+                        await navigator.share({
+                            title: 'Mon Link Tree',
+                            text: 'Retrouve tous mes réseaux ici !',
+                            url: window.location.href
+                        });
+                    } catch (err) {
+                        console.log('Error sharing:', err);
+                    }
+                } else {
+                    showToast('Partage non supporté sur ce navigateur');
+                }
+            }
+
+            // Show toast notification
+            window.showToast = function(message) {
+                const toast = document.getElementById('toast');
+                const toastMessage = document.getElementById('toast-message');
+                toastMessage.textContent = message;
+                toast.classList.remove('opacity-0');
+                toast.classList.add('opacity-100');
+
+                setTimeout(() => {
+                    toast.classList.remove('opacity-100');
+                    toast.classList.add('opacity-0');
+                }, 3000);
+            }
+
+            // Add subtle 3D tilt effect on mouse move for cards
+            document.querySelectorAll('a.group').forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+
+                    const rotateX = (y - centerY) / 20;
+                    const rotateY = (centerX - x) / 20;
+
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale(1)';
+                });
+            });
+        }
+    </script>
+<script src="https://deepsite.hf.co/deepsite-badge.js"></script>
+</body>
+</html>
